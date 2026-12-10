@@ -1,0 +1,5 @@
+method,silhouette_batch,silhouette_condition
+raw,0.879,0.131
+mean_center,-0.023,0.745
+combat_style,-0.023,0.697
+pca_remove,-0.009,0.694
